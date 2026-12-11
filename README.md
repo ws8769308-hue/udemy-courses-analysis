@@ -30,9 +30,11 @@ The snapshot stops on 6 July 2017, so 2017 totals cover only about half a year.
 
 ## Files
 
-- `udemy-project.pbix`: the Power BI report. The data model is embedded, so no connection setup is needed.
-- `udemy-courses.csv`: the cleaned dataset.
-- `udemy-project-walkthrough.mp4`: a 59-second walkthrough of the four pages and the filters.
+- `udemy-courses.csv`: the cleaned dataset, in this repository.
+- [udemy-project.pbix](https://github.com/ws8769308-hue/udemy-courses-analysis/releases/download/v1.0/udemy-project.pbix): the Power BI report. The data model is embedded, so no connection setup is needed.
+- [udemy-project-walkthrough.mp4](https://github.com/ws8769308-hue/udemy-courses-analysis/releases/download/v1.0/udemy-project-walkthrough.mp4): a 59-second walkthrough of the four pages and the filters.
+
+The two large files are attached to the [v1.0 release](https://github.com/ws8769308-hue/udemy-courses-analysis/releases/tag/v1.0).
 
 ## How to open the report
 
